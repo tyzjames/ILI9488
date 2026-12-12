@@ -35,7 +35,7 @@
 typedef volatile uint32 RwReg;
 #endif
 #if defined (__AVR__) || defined(TEENSYDUINO) || defined (__arm__) || defined (__STM32F1__)
-#define USE_FAST_PINIO
+// #define USE_FAST_PINIO
 #endif
 
 #define ILI9488_TFTWIDTH  320
